@@ -33,7 +33,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.7",
-    "eslint": "8.47.0",
+    "eslint": "9.26.0",
     "eslint-config-next": "13.4.13",
     "express": "^4.21.2",
     "fhirclient": "^2.5.2",
